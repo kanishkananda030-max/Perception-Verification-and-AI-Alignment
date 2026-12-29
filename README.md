@@ -14,7 +14,7 @@ As AI systems take on longer, multi-step tasks like writing code, running resear
 
 Without outside checks, small errors and prompt biases build up over time. An AI can sound completely confident while drifting away from the truth, caving in to user pressure (sycophancy), or spiraling into model collapse when trained on its own unverified outputs.
 
-This repository shares a lightweight, two-equation state-space model built from basic first principles. Instead of using another giant, opaque neural network to babysit an AI, these two equations act like a **transparent thermostat and circuit breaker**. They track internal bias against live verification step-by-step and trigger an automatic pause the moment truth fidelity drops below 50%.
+This repository shares a lightweight, two-equation state-space model built from basic first principles. Instead of using another giant, opaque neural network to monitor an AI, these two equations act like a **transparent thermostat and circuit breaker**. They track internal bias against live verification step-by-step and trigger an automatic pause the moment truth fidelity drops below 50%.
 
 ---
 
