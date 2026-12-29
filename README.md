@@ -3,8 +3,7 @@
 
 **Author:** Kanishka Nanda (Independent High School Student Researcher)  
 **Date:** December 29, 2026  
-**Contact:** kanishkananda.030@gmail.com 
-
+**Contact:**  kanishkananda.030@gmail.com  
 **Topics:** AI Alignment, Agent Oversight, Sycophancy & Hallucination Detection  
 
 ---
