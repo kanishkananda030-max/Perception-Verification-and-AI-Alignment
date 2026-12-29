@@ -119,4 +119,4 @@ Fitting **Equation 1** directly to the unverified model's curve extracted Qwen2.
 ## 7. Scope & License
 
 * **Scope & Future Work:** This model tracks truth fidelity and drift in neural networks and multi-step agent loops using normalized, dimensionless variables. The current empirical benchmark tests a 1.5B-parameter open-source model (`Qwen2.5-1.5B-Instruct`), so future work will focus on testing larger frontier models and multi-turn coding agents.
-* **License:** Released free to use under the **MIT License** (code) and **CC-BY-4.0** (paper and figures). Please cite the author and Zenodo DOI when building on this work.
+* **License:** Released free to use under the **MIT License** (code) and (paper and figures). Please cite the author and Zenodo DOI when building on this work.
